@@ -1,4 +1,4 @@
-# webcon-bps
+# webconbps
 
 Small WEBCON BPS snippets: form rules, JavaScript and SQL that solve one problem each.
 Every folder has its own README with what it does, how to adapt it and where it breaks.
