@@ -124,6 +124,11 @@
         }
 
         function keydown(e) {
+            if (!popup.isConnected) {
+                document.removeEventListener('keydown', keydown, true);
+                return;
+            }
+
             if (e.key === 'Escape') {
                 e.preventDefault();
                 e.stopPropagation();
